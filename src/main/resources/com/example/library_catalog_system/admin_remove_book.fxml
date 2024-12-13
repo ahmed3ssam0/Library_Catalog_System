@@ -13,7 +13,7 @@
 
     <Text text="Remove Book" layoutX="50" layoutY="50" styleClass="welcome-text"/>
     <TextField fx:id="removebookid" focusTraversable="false" promptText="Book ID"/>
-    <PasswordField fx:id="removebookadminpassword" focusTraversable="false" promptText="Admin Password"/>
+    <PasswordField fx:id="removeadminpassword" focusTraversable="false" promptText="Admin Password"/>
 
     <Label fx:id="messageLabel" alignment="CENTER" contentDisplay="CENTER"/>
 
