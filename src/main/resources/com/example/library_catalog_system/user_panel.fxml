@@ -11,10 +11,9 @@
     <Text text="Welcome Back User!" layoutX="50" layoutY="50" styleClass="welcome-text"/>
 
     <HBox fx:id="box" spacing="50" alignment="CENTER">
-        <Button focusTraversable="false" text="Books"/>
-        <Button focusTraversable="false" text="Borrowings"/>
+        <Button focusTraversable="false" text="Books" onAction="#userView"/>
+        <Button focusTraversable="false" text="Borrowings" onAction="#customerBorrowHistory"/>
         <Button focusTraversable="false" text="Cart"/>
-        <Button focusTraversable="false" text="Settings"/>
         <Button focusTraversable="false" text="Logout" fx:id="back" onAction="#backToHome"/>
     </HBox>
 

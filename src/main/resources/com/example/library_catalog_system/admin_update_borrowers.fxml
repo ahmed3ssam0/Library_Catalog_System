@@ -11,10 +11,10 @@
       fx:controller="com.example.library_catalog_system.Controller" stylesheets="@style.css">
 
     <Text text="Update Borrower" layoutX="50" layoutY="50" styleClass="welcome-text"/>
-    <TextField fx:id="updateborrowerid" focusTraversable="false" promptText="Borrower ID"/>
-    <TextField fx:id="updateborroweraddress" focusTraversable="false" promptText="New Address"/>
-    <TextField fx:id="updateborrowerphone" focusTraversable="false" promptText="New Phone"/>
-    <TextField fx:id="updateborroweremail" focusTraversable="false" promptText="New Email"/>
+    <TextField fx:id="updateborrowerid" promptText="Borrower ID"/>
+    <TextField fx:id="updateborroweraddress" promptText="New Address"/>
+    <TextField fx:id="updateborrowerphone" promptText="New Phone"/>
+    <TextField fx:id="updateborroweremail" promptText="New Email"/>
 
     <Label fx:id="messageLabel" alignment="CENTER" contentDisplay="CENTER"/>
 
